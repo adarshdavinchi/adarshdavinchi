@@ -1,7 +1,7 @@
 # Default crawlers (Google, Bing, etc.)
+# Note: /auth/ is intentionally omitted here so search crawlers can read its noindex,nofollow meta tag and deindex cleanly.
 User-agent: *
 Allow: /
-Disallow: /auth/
 Disallow: /onboarding/
 Disallow: /chat/
 Disallow: /modal
